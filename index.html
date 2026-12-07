@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Buku Saku | ZHM Premiere Hotel</title>
+
+    <meta name="theme-color" content="#123b35">
+    <meta name="description" content="Buku Saku Digital ZHM Premiere Hotel">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="icon.svg">
+
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">ZHM</div>
+        <div>
+            <h3>ZHM PREMIERE HOTEL</h3>
+            <small>DIGITAL EMPLOYEE HANDBOOK</small>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <span class="tag">EMPLOYEE PORTAL</span>
+
+            <h1>Welcome<br>to ZHM Premiere</h1>
+
+            <p>
+                Buku saku digital untuk panduan,
+                informasi, dan pengingat kerja.
+            </p>
+
+            <div class="date" id="today"></div>
+        </section>
+
+        <section class="section">
+            <h2>Menu Utama</h2>
+
+            <div class="menu-grid">
+
+                <button onclick="showPage('rules')">
+                    <span>📘</span>
+                    <b>Rules Hotel</b>
+                    <small>Peraturan karyawan</small>
+                </button>
+
+                <button onclick="showPage('sop')">
+                    <span>📋</span>
+                    <b>SOP</b>
+                    <small>Standar operasional</small>
+                </button>
+
+                <button onclick="showPage('shift')">
+                    <span>⏰</span>
+                    <b>Jadwal Kerja</b>
+                    <small>Atur shift dan alarm</small>
+                </button>
+
+                <button onclick="showPage('emergency')">
+                    <span>🚨</span>
+                    <b>Emergency</b>
+                    <small>Panduan keadaan darurat</small>
+                </button>
+
+            </div>
+        </section>
+
+        <section class="section" id="pages">
+
+            <div id="homeInfo" class="content-card">
+                <h2>Informasi Karyawan</h2>
+                <p>
+                    Selalu menjaga profesionalisme,
+                    memberikan pelayanan terbaik,
+                    dan mematuhi prosedur operasional hotel.
+                </p>
+            </div>
+
+            <div id="rules" class="content-card hidden">
+                <button class="back" onclick="showPage('home')">← Kembali</button>
+                <h2>Rules Hotel</h2>
+
+                <h3>1. Disiplin Kerja</h3>
+                <ul>
+                    <li>Datang sesuai jadwal kerja.</li>
+                    <li>Melakukan absensi sesuai ketentuan.</li>
+                    <li>Mematuhi arahan supervisor.</li>
+                    <li>Melakukan serah terima pekerjaan.</li>
+                </ul>
+
+                <h3>2. Grooming</h3>
+                <ul>
+                    <li>Menggunakan seragam sesuai standar.</li>
+                    <li>Menjaga kebersihan dan kerapian diri.</li>
+                    <li>Menggunakan name tag.</li>
+                    <li>Menjaga penampilan profesional.</li>
+                </ul>
+
+                <h3>3. Attitude</h3>
+                <ul>
+                    <li>Ramah dan sopan kepada tamu.</li>
+                    <li>Menghormati rekan kerja.</li>
+                    <li>Tidak berbicara kasar.</li>
+                    <li>Menjaga sikap profesional.</li>
+                </ul>
+
+                <h3>4. Kerahasiaan</h3>
+                <ul>
+                    <li>Menjaga data dan privasi tamu.</li>
+                    <li>Tidak menyebarkan informasi internal.</li>
+                    <li>Tidak membagikan foto tamu tanpa izin.</li>
+                </ul>
+
+                <h3>5. Area Kerja</h3>
+                <ul>
+                    <li>Menjaga kebersihan area kerja.</li>
+                    <li>Menggunakan fasilitas hotel dengan baik.</li>
+                    <li>Melaporkan kerusakan kepada atasan.</li>
+                </ul>
+            </div>
+
+            <div id="sop" class="content-card hidden">
+                <button class="back" onclick="showPage('home')">← Kembali</button>
+                <h2>SOP Dasar Karyawan</h2>
+
+                <h3>Sebelum Bekerja</h3>
+                <ol>
+                    <li>Datang sesuai jadwal.</li>
+                    <li>Melakukan absensi.</li>
+                    <li>Memastikan grooming sesuai standar.</li>
+                    <li>Mengikuti briefing.</li>
+                    <li>Memeriksa area kerja.</li>
+                </ol>
+
+                <h3>Pelayanan Tamu</h3>
+                <ol>
+                    <li>Sambut tamu dengan ramah.</li>
+                    <li>Dengarkan kebutuhan tamu.</li>
+                    <li>Berikan informasi yang benar.</li>
+                    <li>Koordinasikan permintaan kepada departemen terkait.</li>
+                    <li>Pastikan kebutuhan tamu ditindaklanjuti.</li>
+                </ol>
+
+                <h3>Menangani Keluhan</h3>
+                <ol>
+                    <li>Dengarkan keluhan dengan tenang.</li>
+                    <li>Jangan menyalahkan tamu.</li>
+                    <li>Catat informasi sesuai prosedur.</li>
+                    <li>Laporkan kepada supervisor.</li>
+                    <li>Lakukan tindak lanjut sesuai arahan.</li>
+                </ol>
+
+                <h3>Akhir Shift</h3>
+                <ol>
+                    <li>Menyelesaikan pekerjaan.</li>
+                    <li>Membersihkan area.</li>
+                    <li>Mengamankan peralatan.</li>
+                    <li>Melakukan serah terima.</li>
+                    <li>Melakukan absensi pulang.</li>
+                </ol>
+            </div>
+
+            <div id="shift" class="content-card hidden">
+                <button class="back" onclick="showPage('home')">← Kembali</button>
+
+                <h2>Pengaturan Shift</h2>
+                <p>Atur pengingat sesuai jadwal kerja kamu.</p>
+
+                <label>Nama Shift</label>
+                <select id="shiftName">
+                    <option>Morning</option>
+                    <option>Middle</option>
+                    <option>Afternoon</option>
+                    <option>Night</option>
+                    <option>Custom</option>
+                </select>
+
+                <label>Jam Mulai Kerja</label>
+                <input type="time" id="workTime" value="07:00">
+
+                <label>Pengingat Sebelum Kerja</label>
+                <select id="reminder">
+                    <option value="0">Tepat waktu</option>
+                    <option value="5">5 menit</option>
+                    <option value="10" selected>10 menit</option>
+                    <option value="15">15 menit</option>
+                    <option value="30">30 menit</option>
+                    <option value="60">1 jam</option>
+                </select>
+
+                <label class="check">
+                    <input type="checkbox" id="enableReminder" checked>
+                    Aktifkan pengingat
+                </label>
+
+                <button class="main-btn" onclick="saveShift()">
+                    Simpan Jadwal
+                </button>
+
+                <button class="secondary-btn" onclick="enableNotifications()">
+                    Izinkan Notifikasi
+                </button>
+
+                <div id="shiftResult" class="result"></div>
+            </div>
+
+            <div id="emergency" class="content-card hidden">
+                <button class="back" onclick="showPage('home')">← Kembali</button>
+
+                <h2>Emergency Guide</h2>
+
+                <h3>Kebakaran</h3>
+                <ul>
+                    <li>Segera laporkan kepada Security.</li>
+                    <li>Aktifkan prosedur alarm sesuai ketentuan.</li>
+                    <li>Ikuti jalur evakuasi.</li>
+                    <li>Jangan menggunakan lift.</li>
+                    <li>Jangan kembali sebelum dinyatakan aman.</li>
+                </ul>
+
+                <h3>Kondisi Medis</h3>
+                <ul>
+                    <li>Hubungi petugas terlatih.</li>
+                    <li>Informasikan kepada supervisor.</li>
+                    <li>Jangan melakukan tindakan di luar kompetensi.</li>
+                </ul>
+
+                <h3>Keamanan</h3>
+                <ul>
+                    <li>Utamakan keselamatan diri dan tamu.</li>
+                    <li>Hubungi Security.</li>
+                    <li>Ikuti instruksi petugas berwenang.</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <section class="section">
+            <div class="notice">
+                <b>Important Notice</b>
+                <p>
+                    Materi ini merupakan draft panduan umum.
+                    Peraturan dan SOP resmi harus disesuaikan
+                    dengan kebijakan manajemen ZHM Premiere Hotel.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <nav class="bottom-nav">
+        <button onclick="showPage('home')">🏠<small>Home</small></button>
+        <button onclick="showPage('rules')">📘<small>Rules</small></button>
+        <button onclick="showPage('sop')">📋<small>SOP</small></button>
+        <button onclick="showPage('shift')">⏰<small>Shift</small></button>
+    </nav>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
